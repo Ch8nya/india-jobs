@@ -1,0 +1,12 @@
+[project]
+name = "india-jobs"
+version = "0.1.0"
+description = "AI Exposure of the Indian Job Market"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "tenacity>=8.3",
+]

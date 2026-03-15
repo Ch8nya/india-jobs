@@ -1,0 +1,358 @@
+nco_code,title,major_group,is_it_bpo
+1111.0,Legislators,Managers,False
+1112.0,Senior Government,Managers,False
+1114.0,Senior Officials of Special-interest Organizations,Managers,False
+1120.0,Managing Directors and Chief Executives,Managers,False
+1211.0,Finance Managers,Managers,False
+1212.0,Human Resource Managers,Managers,False
+1213.0,Policy and Planning Managers,Managers,False
+1219.0,Business Services and Administration Managers Not Elsewhere Classified,Managers,False
+1221.0,Sales and Marketing Managers,Managers,False
+1222.0,Advertising and Public Relation Managers,Managers,False
+1223.0,Research and Development Managers,Managers,False
+6112.0,Tree and Shrub Crop Grower,"Skilled Agricultural, Forestry & Fishery Workers",False
+6113.0,"Gardeners, Horticultural and Nursery Growers","Skilled Agricultural, Forestry & Fishery Workers",False
+6114.0,Mixed Crop Growers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6121.0,Livestock and Dairy Producers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6122.0,Poultry Producers,"Skilled Agricultural, Forestry & Fishery Workers",False
+1311.0,Agricultural and Forestry Production Managers,Managers,False
+1321.0,Manufacturing Managers,Managers,False
+1322.0,Mining Managers,Managers,False
+1323.0,Construction Managers,Managers,False
+1324.0,"Supply, Distribution and Related Managers",Managers,False
+1330.0,Information and Communication Technology Services Manager,Managers,False
+1345.0,Education Managers,Managers,False
+1346.0,Financial and Insurance Service Branch Managers,Managers,False
+1411.0,Hotel Managers,Managers,False
+1412.0,Restaurant Managers,Managers,False
+1420.0,Retail and Wholesale Trade Managers,Managers,False
+1431.0,"Sports, Recreation and Cultural Centre Manager",Managers,False
+2111.0,Physicists and Astronomers,Professionals,False
+2112.0,Meteorologists,Professionals,False
+2113.0,Chemists,Professionals,False
+2114.0,Geologists and Geophysicists,Professionals,False
+2120.0,"Mathematicians, Actuaries and Statisticians",Professionals,False
+2131.0,"Biologists, Botanists, Zoologists and Related Professionals",Professionals,False
+2132.0,"Farming, Forestry and Fisheries",Professionals,False
+2133.0,Environmental Protection Professionals,Professionals,False
+2141.0,Industrial and Production Engineers,Professionals,False
+2142.0,Civil Engineers,Professionals,False
+2143.0,Environmental Engineers,Professionals,False
+2144.0,Mechanical Engineers,Professionals,False
+2145.0,Chemical Engineers,Professionals,False
+2146.0,"Mining Engineers, Metallurgists and Related Professionals",Professionals,False
+2149.0,"Engineering Professionals, n.e.c",Professionals,False
+2151.0,Electrical Engineers,Professionals,False
+2152.0,Electronics Engineers,Professionals,False
+2153.0,Telecommunication Engineers,Professionals,False
+2161.0,Building Architects,Professionals,False
+2163.0,Product and Garment Designers,Professionals,False
+2164.0,Town and Traffic Planners,Professionals,False
+2165.0,Cartographers and Surveyors,Professionals,False
+2166.0,Graphic and Multimedia Designers,Professionals,False
+2211.0,"Generalist Medical Practitioners, Allopathic",Professionals,False
+2212.0,Special Medical Practitioners,Professionals,False
+2221.0,Nursing Professionals,Professionals,False
+2230.0,Traditional and Complementary Medicine Professionals,Professionals,False
+2240.0,Paramedical Practitioners,Professionals,False
+2250.0,Veterinarians,Professionals,False
+2261.0,Dental Specialists,Professionals,False
+2262.0,Pharmacists,Professionals,False
+2263.0,Environmental and Occupational Health and Hygiene Professionals,Professionals,False
+2264.0,Physiotherapists,Professionals,False
+2265.0,Dieticians and Nutritionists,Professionals,False
+2266.0,Audiologists and Speech Therapists,Professionals,False
+2267.0,Optometrists and Ophthalmic Opticians,Professionals,False
+2269.0,Health Professionals Not Elsewhere Classified,Professionals,False
+2310.0,University and Higher Education Teachers,Professionals,False
+2320.0,Vocational Education Teachers,Professionals,False
+2330.0,Senior Secondary and Secondary School Teaching Professionals,Professionals,False
+2341.0,Primary School Teachers,Professionals,False
+2342.0,Early Childhood Educators,Professionals,False
+2351.0,Education Method Specialists,Professionals,False
+2352.0,Special Needs Teachers,Professionals,False
+2355.0,Other Arts Teacher,Professionals,False
+2356.0,Information Technology Trainers,Professionals,True
+2359.0,Teaching Professionals Not Elsewhere Classified,Professionals,False
+2411.0,Accountants,Professionals,False
+2412.0,Financial and Investment Advisors,Professionals,False
+2421.0,Management and Organization Analysts,Professionals,True
+2423.0,Personal and Careers Professionals,Professionals,False
+2431.0,Advertising and Marketing Professionals,Professionals,False
+2432.0,Public Relations Professionals,Professionals,False
+2433.0,Technical and Medical Sales Professional (excluding ICT),Professionals,False
+2434.0,Information and Communication Technology Sales Professionals,Professionals,False
+2511.0,Systems Analysts,Professionals,True
+2512.0,Software Developers,Professionals,True
+2513.0,Web and Multimedia Developers,Professionals,True
+2519.0,Software and Applications Developers and Analysts Not Elsewhere Classified,Professionals,True
+2521.0,Database Designers and Administrators,Professionals,True
+2522.0,Systems Administrators,Professionals,True
+2523.0,Computer Network Professionals,Professionals,True
+2611.0,Lawyers,Professionals,False
+2612.0,Judges,Professionals,False
+2619.0,"Legal Professionals, n.e.c",Professionals,False
+2621.0,Archivists and Curators,Professionals,False
+2622.0,Librarians and Related Information Professionals,Professionals,False
+2631.0,Economists,Professionals,False
+2632.0,"Sociologists, Anthropologists and Related Professionals",Professionals,False
+2633.0,"Philosophers, Historians and Political Scientists",Professionals,False
+2634.0,Psychologists,Professionals,False
+2635.0,Social Work and Counselling Professionals,Professionals,False
+2636.0,Religious Professionals,Professionals,False
+2641.0,Authors and Related Writers,Professionals,False
+2642.0,Journalists,Professionals,False
+2643.0,"Translators, Interpreters and Other Linguists",Professionals,False
+2651.0,Visual Artists,Professionals,False
+2652.0,"Musicians, Singers and Composers",Professionals,False
+2653.0,Dancers and Choreographers,Professionals,False
+2654.0,"Film, Stage and Related Directors and Producers",Professionals,False
+2655.0,Actors,Professionals,False
+2656.0,"Announcers on Radio, Television and Other Media",Professionals,False
+2659.0,Creative and Performing Artists Not Elsewhere Classified,Professionals,False
+3435.0,Other Artistic and Cultural Associate Professionals,Technicians & Associate Professionals,False
+3112.0,Civil Engineering Technicians,Technicians & Associate Professionals,False
+3113.0,Electrical Engineering Technicians,Technicians & Associate Professionals,False
+3114.0,Electronics and Telecommunications Engineering Technicians,Technicians & Associate Professionals,False
+3115.0,Mechanical Engineering Technicians,Technicians & Associate Professionals,False
+3116.0,Chemical Engineering Technicians,Technicians & Associate Professionals,False
+3117.0,Mining and Metallurgical Technicians,Technicians & Associate Professionals,False
+3118.0,Draughtspersons,Technicians & Associate Professionals,False
+3119.0,"Physical and Engineering Science Technicians, n.e.c",Technicians & Associate Professionals,False
+3121.0,Mining Supervisors,Technicians & Associate Professionals,False
+3122.0,Manufacturing Supervisors,Technicians & Associate Professionals,False
+8212.0,Cement and Other Mineral Products Machine Operators,Plant & Machine Operators & Assemblers,False
+3123.0,Construction Supervisors,Technicians & Associate Professionals,False
+3131.0,Power Production Plant Operators,Technicians & Associate Professionals,False
+3132.0,Incinerator and Water-Treatment Plant Operators,Technicians & Associate Professionals,False
+3133.0,Chemical Processing Plant Controllers,Technicians & Associate Professionals,False
+3134.0,Petroleum and Natural Gas Refining Plant Operators,Technicians & Associate Professionals,False
+3135.0,Metal Production Process Controllers,Technicians & Associate Professionals,False
+3139.0,Process Control Technicians Not Elsewhere Classified,Technicians & Associate Professionals,False
+3141.0,Life Science Technicians (Excluding Medical),Technicians & Associate Professionals,False
+3142.0,Agricultural Technicians,Technicians & Associate Professionals,False
+3151.0,Ship’s Engineers,Technicians & Associate Professionals,False
+3152.0,Ship’s Deck Officers and Pilots,Technicians & Associate Professionals,False
+3153.0,Aircraft Pilots and Related Associate Professionals,Technicians & Associate Professionals,False
+3154.0,Air Traffic Controller,Technicians & Associate Professionals,False
+3211.0,Medical Imaging and Therapeutic Equipment Technicians,Technicians & Associate Professionals,False
+3212.0,Medical and Pathology Laboratory Technicians,Technicians & Associate Professionals,False
+3213.0,Pharmaceutical Technicians and Assistants,Technicians & Associate Professionals,False
+3214.0,Medical and Dental Prosthetic Technicians,Technicians & Associate Professionals,False
+3221.0,Nursing Associate Professionals,Technicians & Associate Professionals,False
+3240.0,Veterinary Technicians and Assistants,Technicians & Associate Professionals,False
+3252.0,Medical Records and Health Information Technicians,Technicians & Associate Professionals,False
+3253.0,Community Health Workers,Technicians & Associate Professionals,False
+3254.0,Dispensing Opticians,Technicians & Associate Professionals,False
+3255.0,Physiotherapy Technicians and Assistants,Technicians & Associate Professionals,False
+3256.0,Medical Assistants,Technicians & Associate Professionals,False
+3257.0,Environmental and Occupational Health Inspectors and Associates,Technicians & Associate Professionals,False
+3311.0,Securities and Finance Dealers and Brokers,Technicians & Associate Professionals,False
+3312.0,Credit and Loan Officers,Technicians & Associate Professionals,False
+3313.0,"Statistical, Mathematical and Related Associate Professionals",Technicians & Associate Professionals,False
+3315.0,Valuers and Loss Assessors,Technicians & Associate Professionals,False
+3321.0,Insurance Representatives,Technicians & Associate Professionals,False
+3322.0,Commercial Sales Representatives,Technicians & Associate Professionals,False
+3323.0,Buyers,Technicians & Associate Professionals,False
+3334.0,Real Estate Agents and Property Managers,Technicians & Associate Professionals,False
+3339.0,Business Service Agents Not Elsewhere Classified,Technicians & Associate Professionals,False
+3341.0,Office Supervisors,Technicians & Associate Professionals,False
+3351.0,Customs and Border Inspectors,Technicians & Associate Professionals,False
+3352.0,Govt. Tax and Excise Officials,Technicians & Associate Professionals,False
+3353.0,Government Social Benefits Officials,Technicians & Associate Professionals,False
+3355.0,Police Inspectors and Detectives,Technicians & Associate Professionals,False
+3411.0,Legal and Related Associate Professionals,Technicians & Associate Professionals,False
+3412.0,Social Work Associate Professionals,Technicians & Associate Professionals,False
+3421.0,Athletes and Sports Players,Technicians & Associate Professionals,False
+3422.0,"Sports Coaches, Instructors and Officials",Technicians & Associate Professionals,False
+3423.0,Fitness and Recreation Instructors and Programme Leaders,Technicians & Associate Professionals,False
+3431.0,Photographers,Technicians & Associate Professionals,False
+3432.0,Interior Designers and Decorators,Technicians & Associate Professionals,False
+3434.0,Chefs,Technicians & Associate Professionals,False
+3511.0,Information and Communication Technology Operations Technicians,Technicians & Associate Professionals,False
+3512.0,Information and Communication Technology User Support Technicians,Technicians & Associate Professionals,False
+3513.0,Computer Network and Systems Technician,Technicians & Associate Professionals,True
+3521.0,Broadcasting and Audio-Visual Technicians,Technicians & Associate Professionals,False
+3522.0,Telecommunication Engineering Technicians,Technicians & Associate Professionals,False
+4110.0,General Office Clerks,Clerical Support Workers,False
+4120.0,Secretaries (General),Clerical Support Workers,False
+4131.0,Typists and Word Processing Operators,Clerical Support Workers,False
+4132.0,Data Entry Clerks,Clerical Support Workers,True
+4211.0,Bank Tellers and Related Clerks,Clerical Support Workers,False
+4212.0,"Bookmakers, Croupiers and Related Gaming Workers",Clerical Support Workers,False
+4213.0,Pawnbrokers and Money-lenders,Clerical Support Workers,False
+4214.0,Debt Collectors and Related Workers,Clerical Support Workers,False
+4221.0,Travel Consultants and Clerks,Clerical Support Workers,False
+4222.0,Contact Centre Information Clerks,Clerical Support Workers,False
+4223.0,Telephone Switch Board Operators,Clerical Support Workers,False
+4224.0,Hotel Receptionists,Clerical Support Workers,False
+4311.0,Accounting and Bookkeeping Clerks,Clerical Support Workers,False
+4312.0,Statistical Finance and Insurance Clerks,Clerical Support Workers,False
+4313.0,Payroll Clerks,Clerical Support Workers,False
+4321.0,Stock Clerks,Clerical Support Workers,False
+4322.0,Production Clerks,Clerical Support Workers,False
+4323.0,Transport Clerks,Clerical Support Workers,False
+4411.0,Library Clerks,Clerical Support Workers,False
+4412.0,Mail Carriers and Sorting Clerks,Clerical Support Workers,False
+4413.0,"Coding, Proof-Reading and Related Clerks",Clerical Support Workers,False
+4414.0,Scribes and Related Clerks,Clerical Support Workers,False
+4416.0,Personnel Clerks,Clerical Support Workers,False
+4419.0,Clerical Support Workers Not Elsewhere Classified,Clerical Support Workers,False
+5111.0,Travel Attendants and Travel Stewards,Service & Sales Workers,False
+5112.0,Transport Conductors,Service & Sales Workers,False
+5113.0,Travel Guides,Service & Sales Workers,False
+5122.0,Cooks,Service & Sales Workers,False
+5131.0,Waiters,Service & Sales Workers,False
+5132.0,Bartenders,Service & Sales Workers,False
+5141.0,Hairdressers,Service & Sales Workers,False
+5151.0,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments",Service & Sales Workers,False
+5152.0,Domestic Housekeepers,Service & Sales Workers,False
+5153.0,Building Caretakers,Service & Sales Workers,False
+5161.0,"Astrologers, Fortune Tellers and Related Workers",Service & Sales Workers,False
+5163.0,Undertakers and Embalmers,Service & Sales Workers,False
+5165.0,Driving Instructors,Service & Sales Workers,False
+5211.0,Stall and Market Salespersons,Service & Sales Workers,False
+5212.0,Street Food Salespersons,Service & Sales Workers,False
+5222.0,Shop Supervisors,Service & Sales Workers,False
+5223.0,Shop Sales Assistants,Service & Sales Workers,False
+5241.0,Fashion and Other Models,Service & Sales Workers,False
+5242.0,Sales Demonstrators,Service & Sales Workers,False
+5243.0,Door-to-Door Salespersons,Service & Sales Workers,False
+5244.0,Contact Centre Sales Person,Service & Sales Workers,False
+5245.0,Service Station Attendants,Service & Sales Workers,False
+5249.0,Sales Workers Not Elsewhere Classified,Service & Sales Workers,False
+5311.0,Child Care Workers,Service & Sales Workers,False
+5322.0,Home Based Personal Care Workers,Service & Sales Workers,False
+5329.0,Personal Care Workers in Health Services Not Elsewhere Classified,Service & Sales Workers,False
+5411.0,Fire-fighters,Service & Sales Workers,False
+5412.0,Police Officers,Service & Sales Workers,False
+5413.0,Prison Guards,Service & Sales Workers,False
+5414.0,Security Guards,Service & Sales Workers,False
+6111.0,Field Crop and Vegetable Growers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6123.0,Apiarists and Sericulturists,"Skilled Agricultural, Forestry & Fishery Workers",False
+6129.0,Animal Producers Not Elsewhere Classified,"Skilled Agricultural, Forestry & Fishery Workers",False
+6130.0,Mixed Crop and Animal Workers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6210.0,Forestry and Related Workers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6221.0,Aquaculture Workers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6222.0,Inland and Coastal Water Fishery Workers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6223.0,Deep Sea Fishery Workers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6224.0,Hunters and Trappers,"Skilled Agricultural, Forestry & Fishery Workers",False
+6310.0,Subsistence Crop Farmers,"Skilled Agricultural, Forestry & Fishery Workers",False
+7111.0,House Builders,Craft & Related Trades Workers,False
+7112.0,Bricklayers and Related Workers,Craft & Related Trades Workers,False
+7113.0,"Stonemasons Stone Cutters, Splitters and Carvers",Craft & Related Trades Workers,False
+7114.0,"Concrete Placers, Concrete Finishers and Related Workers",Craft & Related Trades Workers,False
+7115.0,Carpenters and Joiners,Craft & Related Trades Workers,False
+7119.0,"Building Frame and Related Traders Workers, n.e.c",Craft & Related Trades Workers,False
+7121.0,Roofers,Craft & Related Trades Workers,False
+7122.0,Floor Layers and Tile Setters,Craft & Related Trades Workers,False
+7123.0,Plasterers,Craft & Related Trades Workers,False
+7124.0,Insulation Workers,Craft & Related Trades Workers,False
+7125.0,Glaziers,Craft & Related Trades Workers,False
+7126.0,Plumbers and Pipe Fitters,Craft & Related Trades Workers,False
+7127.0,Air Conditioning and Refrigeration Mechanics,Craft & Related Trades Workers,False
+7131.0,Painters and Related Workers,Craft & Related Trades Workers,False
+7132.0,Spray Painters and Varnishers,Craft & Related Trades Workers,False
+7211.0,Metal Moulders and Core Makers,Craft & Related Trades Workers,False
+7212.0,Welders and Flame Cutters,Craft & Related Trades Workers,False
+7213.0,Sheet Metal Worker,Craft & Related Trades Workers,False
+7214.0,Structural Metal Preparers and Erectors,Craft & Related Trades Workers,False
+7215.0,Riggers and Cable Splicers,Craft & Related Trades Workers,False
+7221.0,"Blacksmiths, Hammersmiths and Forging Press Workers",Craft & Related Trades Workers,False
+7222.0,Tool Makers and Related Workers,Craft & Related Trades Workers,False
+7223.0,Metal Working Machine Tool Setters and Operators,Craft & Related Trades Workers,False
+7231.0,Motor Vehicle Mechanics and Fitters,Craft & Related Trades Workers,False
+7224.0,"Metal Polishers, Wheel Grinders and Tool Sharpeners",Craft & Related Trades Workers,False
+7232.0,Aircraft Engine Mechanics and Repairers,Craft & Related Trades Workers,False
+7233.0,Agricultural and Industrial Machinery Mechanics and Repairers,Craft & Related Trades Workers,False
+7311.0,Precision Instrument Makers and Repairers,Craft & Related Trades Workers,False
+7312.0,Musical Instrument Makers and Tuners,Craft & Related Trades Workers,False
+7313.0,Jewellery and Precision Metal Workers,Craft & Related Trades Workers,False
+7134.0,Potters and Related Workers,Craft & Related Trades Workers,False
+7315.0,"Glass Makers, Cutters, Grinders and Finishers",Craft & Related Trades Workers,False
+7316.0,"Sign Writer, Decorative Painters, Engravers and Etchers",Craft & Related Trades Workers,False
+7317.0,"Handicraft Workers in Wood, Basketry and Related Materials",Craft & Related Trades Workers,False
+7318.0,"Handicraft Workers in Textiles, Leather and Related Materials",Craft & Related Trades Workers,False
+7321.0,Pre-press Technicians,Craft & Related Trades Workers,False
+7322.0,Printers,Craft & Related Trades Workers,False
+7323.0,Print Finishing and Binding Workers,Craft & Related Trades Workers,False
+7411.0,Building and Related Electricians,Craft & Related Trades Workers,False
+7413.0,Electrical Line Installers and Repairers,Craft & Related Trades Workers,False
+7412.0,Electrical Mechanics and Fitters,Craft & Related Trades Workers,False
+7421.0,Electronic Mechanics and Servicers,Craft & Related Trades Workers,False
+7422.0,Information and Communications Technology Installers and Servicers,Craft & Related Trades Workers,False
+7511.0,"Butchers, Fishmongers and Related Food Preparers",Craft & Related Trades Workers,False
+7513.0,Dairy Products Makers,Craft & Related Trades Workers,False
+7514.0,"Fruits, Vegetables and Related Preservers",Craft & Related Trades Workers,False
+7515.0,Food and Beverage Tasters and Graders,Craft & Related Trades Workers,False
+7516.0,Tobacco Preparers and Tobacco Products Makers,Craft & Related Trades Workers,False
+7521.0,Wood Treaters,Craft & Related Trades Workers,False
+7522.0,Cabinet Makers and Related Workers,Craft & Related Trades Workers,False
+7523.0,Wood Working Machine Tool Setters and Operators,Craft & Related Trades Workers,False
+7531.0,"Tailors, Dress Makers, Furriers and Hatters",Craft & Related Trades Workers,False
+7532.0,Garment and Related Pattern Makers and Cutters,Craft & Related Trades Workers,False
+7533.0,"Sewing, Embroiderers and Related Workers",Craft & Related Trades Workers,False
+7534.0,Upholsterers and Related Workers,Craft & Related Trades Workers,False
+7535.0,"Pelt Dressers, Tanners and Fellmongers",Craft & Related Trades Workers,False
+7536.0,Shoemakers and Related Workers,Craft & Related Trades Workers,False
+7541.0,Underwater Divers,Craft & Related Trades Workers,False
+7542.0,Shotfirers and Blasters,Craft & Related Trades Workers,False
+7543.0,Product Graders and Testers (Excluding Food and Beverages),Craft & Related Trades Workers,False
+8111.0,Miners and Quarriers,Plant & Machine Operators & Assemblers,False
+8112.0,Mineral and Stone Processing Plant Operators,Plant & Machine Operators & Assemblers,False
+8113.0,Well Drillers and Borers and Related Workers,Plant & Machine Operators & Assemblers,False
+8114.0,"Cement, Stone and Other Mineral Products Machine Operators",Plant & Machine Operators & Assemblers,False
+8121.0,Metal Processing Plant Operators,Plant & Machine Operators & Assemblers,False
+8122.0,"Metal Finishing, Plating and Coating Machine Operators",Plant & Machine Operators & Assemblers,False
+8131.0,Chemical Products Plant and Machine Operators,Plant & Machine Operators & Assemblers,False
+8132.0,Photographic Products Machine Operators,Plant & Machine Operators & Assemblers,False
+8141.0,Rubber Products Machine Operators,Plant & Machine Operators & Assemblers,False
+8142.0,Plastic Products Machine Operators,Plant & Machine Operators & Assemblers,False
+8143.0,Paper Products Machine Operators,Plant & Machine Operators & Assemblers,False
+8151.0,"Fibre Preparing, Spinning and Winding Machine Operators",Plant & Machine Operators & Assemblers,False
+8152.0,Weaving and Knitting Machine Operators,Plant & Machine Operators & Assemblers,False
+8153.0,Sewing Machine Operators,Plant & Machine Operators & Assemblers,False
+8154.0,"Bleaching, Dyeing and Cleaning Machine Operators",Plant & Machine Operators & Assemblers,False
+8155.0,Fur and Leather Preparing Machine Operators,Plant & Machine Operators & Assemblers,False
+8156.0,Shoe Making and Related Machine Operators,Plant & Machine Operators & Assemblers,False
+8157.0,Laundry Machine Operators,Plant & Machine Operators & Assemblers,False
+8159.0,"Textile, Fur and Leather Products Machine Operators, Not Elsewhere Classified",Plant & Machine Operators & Assemblers,False
+8160.0,Food and Related Products Machine Operators,Plant & Machine Operators & Assemblers,False
+8171.0,Pulp and Papermaking Plant Operators,Plant & Machine Operators & Assemblers,False
+8172.0,Wood Processing Plant Operators,Plant & Machine Operators & Assemblers,False
+8181.0,Glass and Ceramics Plant Operators,Plant & Machine Operators & Assemblers,False
+8182.0,Steam-Engine and Boiler Operators,Plant & Machine Operators & Assemblers,False
+8183.0,"Packing, Bottling and Labelling Machine Operators",Plant & Machine Operators & Assemblers,False
+8189.0,Stationary Plant and Machine Operators Not Elsewhere Classified,Plant & Machine Operators & Assemblers,False
+8211.0,Mechanical Machinery Assemblers,Plant & Machine Operators & Assemblers,False
+8219.0,"Assemblers, Not Elsewhere Classified",Plant & Machine Operators & Assemblers,False
+8311.0,Locomotive Engine Drivers,Plant & Machine Operators & Assemblers,False
+8312.0,"Railway Braker, Signal and Switch Operators",Plant & Machine Operators & Assemblers,False
+8321.0,Motorcycle Drivers,Plant & Machine Operators & Assemblers,False
+8322.0,"Car, Taxi and Van Drivers",Plant & Machine Operators & Assemblers,False
+8331.0,Bus and Tram Drivers,Plant & Machine Operators & Assemblers,False
+8332.0,Heavy Truck and Lorry Drivers,Plant & Machine Operators & Assemblers,False
+8341.0,Mobile Farm and Forestry Plant Operators,Plant & Machine Operators & Assemblers,False
+8343.0,"Crane, Hoist and Related Plant Operators",Plant & Machine Operators & Assemblers,False
+8350.0,Ships’ Deck Crews and Related Workers,Plant & Machine Operators & Assemblers,False
+9111.0,Domestic Cleaners and Helpers,Elementary Occupations,False
+9121.0,Hand Launderers and Pressers,Elementary Occupations,False
+9122.0,Vehicle Cleaners,Elementary Occupations,False
+9211.0,Crop Farm Labourers,Elementary Occupations,False
+9215.0,Forestry Labourers,Elementary Occupations,False
+9311.0,Mining and Quarrying Labourers,Elementary Occupations,False
+9312.0,Civil Engineering Labourers,Elementary Occupations,False
+9313.0,Building Construction Labourers,Elementary Occupations,False
+9321.0,Hand Packers,Elementary Occupations,False
+9329.0,"Manufacturing Labourers, Not Elsewhere Classified",Elementary Occupations,False
+9331.0,Hand and Pedal Vehicle Drivers,Elementary Occupations,False
+9332.0,Drivers of Animal-Drawn Vehicles and Machinery,Elementary Occupations,False
+9333.0,Freight Handlers,Elementary Occupations,False
+9412.0,Kitchen Helpers,Elementary Occupations,False
+9510.0,Street and Related Service Workers,Elementary Occupations,False
+9520.0,Street Vendors (excluding Food),Elementary Occupations,False
+9611.0,Garbage and Recycling Collectors,Elementary Occupations,False
+9613.0,Sweepers and Related Labourers,Elementary Occupations,False
+9621.0,"Messengers, Package Deliverers and Luggage Porters",Elementary Occupations,False
+9623.0,Meter Readers and Vending Machine Collectors,Elementary Occupations,False
+9629.0,"Elementary Workers, Not Elsewhere Classified",Elementary Occupations,False
